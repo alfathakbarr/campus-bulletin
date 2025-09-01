@@ -8,3 +8,5 @@ Route::get('/health', function () {
  'time' => now()->toISOString(),
  ]);
 });
+use App\Http\Controllers\ClubController;
+Route::get('/clubs', [ClubController::class, 'index']);
